@@ -1,3 +1,3 @@
 <ul>
-    <li>[Commands](./Commands.md)</li>
+    <li>[commands](./commands.md)</li>
 </ul>
