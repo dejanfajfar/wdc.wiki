@@ -1,1 +1,3 @@
-This is the custom sidebar 
+<ul>
+    <li>[Commands](./Commands.md)</li>
+</ul>
