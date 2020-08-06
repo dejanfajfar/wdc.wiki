@@ -1,0 +1,1 @@
+An overview of all the CLI commands possible in the wdc
