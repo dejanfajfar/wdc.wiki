@@ -1,6 +1,6 @@
 <ul>
-    <li> [[Commands|Commands.md]] </li>
+    <li> [[Commands|Commands]] </li>
     <ul>
-        <li> [[Calc|command-calc.md]] </li>
+        <li> [[Calc|command-calc]] </li>
     </ul>
 </ul>
