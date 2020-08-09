@@ -1,1 +1,5 @@
-An overview of all the CLI commands possible in the wdc
+# Commands
+
+TODO: add introduction text
+
+* [[calc|command-calc.md]]
