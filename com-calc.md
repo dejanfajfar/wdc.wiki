@@ -2,9 +2,7 @@
 
 ## Name
 
-```wdc calc```
-
-Calculate the end time of the current working day
+```wdc calc``` - Calculate the end time of the current working day
 
 ## Syntax
 
