@@ -1,3 +1,3 @@
 ## Commands
 
-- [[calc|com-calc.md]]
+- [[calc|com-calc]]
