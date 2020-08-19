@@ -45,3 +45,26 @@ The content of the export file is also written to the ```stdout``` stream.
 > -r, --raw
 
 By default only the latest/current version of each task is exported. If you require all versions of all tasks then this flag will do that.
+
+## Examples
+
+Simple export of the current month into the default export file
+
+```bash
+$ wdc export
+```
+
+Export the current month in a **csv** format
+
+```bash
+$ wdc export --csv
+```
+
+Export a given month in **csv** format
+
+```bash
+$ wdc export -d 2020-10-25 --csv
+```
+
+This will export the latest version of all tasks that have been booked in October 2020
+

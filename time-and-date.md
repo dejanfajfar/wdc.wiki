@@ -1,4 +1,6 @@
-# Time format
+# Date and Time formats
+
+## Time format
 
 **wdc** uses a simplified time format similar to the military (_hhmm_). This uses a 24 hour format, so not AM/PM.
 
@@ -33,7 +35,7 @@ The table below should provide some additional information and clarification on 
 
 The minutes work as _expected_.
 
-# Date format
+## Date format
 
 **wdc** uses the standard _ISO8601_ date format (```YYYY-MM-DD```).
 
