@@ -16,13 +16,13 @@ The bread and butter command of **wdc**. It starts a new task with the given par
 
 **NOTE:** Closing old tasks is not required because it is _assumed_ that the previous task is finished if a new one is started.
 
-## Arguments
+### Arguments
 
 > START_TIME
 
 The time at which the task was started.
 
-## Options
+### Options
 
 > -t, --tag
 
