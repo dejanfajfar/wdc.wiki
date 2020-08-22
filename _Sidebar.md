@@ -1,3 +1,6 @@
+## Basics
+- [[Date and time|time-and-date]]
+
 ## Commands
 
 - [[calc|com-calc]]
